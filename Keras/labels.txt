@@ -1,0 +1,8 @@
+0 Biological
+1 Cardboard
+2 Metal
+3 Paper
+4 Plastic
+5 Glass
+6 Clothes
+7 Shoes
